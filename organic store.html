@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+    *{
+        font-family: 'Merriweather', serif;
+    }
+    .logo{
+        margin-left: 20px;
+        height: 95px;
+    }
+      .nav-link{
+    color: rgb(86, 84, 84);
+    margin-left: 25px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 30px;
+    }
+
+    .nav-link:hover{
+        color: green;
+    }
+    .navbar-brand{
+    margin-left: 120px;
+    }
+    .cart-icon{
+    position: relative;
+    display: inline-block;
+}
+
+.badge{
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 18px;
+    height: 18px;
+    background: #6a9739;
+    color: white;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .icons{
+    margin-right: 120px;
+    }
+    .hero{
+        margin-top: 60px;
+        margin-left: 180px;
+        height: 700px;
+    
+    }
+   .hero-section{
+    background: linear-gradient(to left, #f4f3f2, #ffffff);
+    padding-top: 80px;
+    padding-bottom: 0px;
+    position: relative;
+    overflow: visible;
+    height: 1000px;
+    min-height: 1200px;
+    margin-top: 0px;
+    }
+.hero-content{
+    padding-left: 100px;
+    padding-top: 80px;
+    line-height: 1.15;
+    transform: translateY(80px);
+    margin-bottom: 50px;
+
+}
+
+.leaf{
+    height: 45px;
+    margin-bottom: 10px;
+}
+
+.sub-heading{
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.main-heading{
+    font-size: 72px;
+    font-weight: 700;
+    margin-bottom:35px;
+    margin-top: 40px;
+}
+
+.hero-text{
+    font-size: 20px;
+    color: #666;
+    margin-bottom:40px;
+    max-width: 600px;
+    margin-top: 40px;
+}
+
+.shop-btn{
+    background: #6a9739;
+    border: none;
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 600;
+}
+ .shop-btn:hover{ 
+    background:#5a8530; 
+}
+.bg-leaf{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 500px;
+    width: 580px;      
+    opacity: 0.30;   
+    z-index: 0;
+}
+.features-section{
+    background:#111111;
+    padding:55px 0;
+    margin-top: 0px;
+}
+
+.feature-box{
+    background:#303030;
+    padding:30px 25px;
+    display:flex;
+    align-items:center;
+    border-radius:5px;
+    height:150px;
+    width: 350px;
+}
+
+
+.feature-box i{
+    font-size:40px;
+    color:#8bc34a;
+}
+
+.feature-box h5{
+    color:white;
+    font-size:25px;
+    font-weight:700;
+    margin-bottom:6px;
+    margin-left: 30px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.feature-box p{
+    color:#ebe8e8;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 10px;
+    font-family: 'Open Sans', sans-serif;
+}
+.px-custom{
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.products-section{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.section-leaf{
+    height:40px;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-size:48px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:50px;
+}
+
+.groceries{
+    padding-left: 160px;
+    padding-right: 160px;
+}
+.product-card{
+    width: 100%;
+    grid-template-columns: auto auto auto auto;
+    height: 400px;
+}
+
+.product-img{
+    width: 100%;
+    height: 400px;
+    padding: 10px;
+}
+
+.product-name{
+    font-size: 24px;
+    font-weight:700;
+    text-align: center;
+}
+
+.price{
+    font-size: 20px;
+     font-weight:700;
+     text-align: center;
+}
+
+.product-img:hover{
+    transform:scale(1.05);
+}
+
+.category{
+    color:#888;
+    font-size:20px;
+    margin-top:20px;
+    text-align: center;
+}
+
+
+.cart-btn{
+    background:#6a9739;
+    border:none;
+    color:white;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+}
+
+.px-custom {
+    padding-left: 50px;
+    padding-right: 80px;
+}
+
+.category-section{
+    background:#f7f5f3;
+    padding:80px 80px 120px;
+    position:relative;
+    margin-top: 200px;
+    margin-bottom: 0px;
+}
+
+.middle-leaf{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -35px;
+    z-index: 100;
+}
+
+.middle-leaf img{
+    width: 180px;
+    height: 90px;
+}
+
+
+.category-card{
+    background:white;
+    border-radius:10px;
+    padding:55px 50px;
+    position:relative;
+    overflow:hidden;
+    padding-top: 40px;
+    margin-top: 80px;
+    min-height:520px;
+    width: 100%;
+    box-shadow: #2e2e2e;
+    padding-left: 20px;
+
+}
+
+.category-card h3{
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.category-card p{
+    font-size:18px;
+    color:#555;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.shop-now-btn{
+    background:#6a9739;
+    color:white;
+    border:none;
+    padding:18px 35px;
+    font-size:20px;
+    font-weight:700;
+}
+
+.shop-now-btn:hover{
+    background:#5a8530;
+    color:white;
+}
+
+.category-column{
+    padding-left: 90px;
+    padding-right: 90px;
+}
+
+.category-card h3,
+.category-card p,
+.category-card button{
+    position: relative;
+    z-index: 2;
+}
+
+.category-img{
+    position: absolute;
+    bottom: 10px;
+    right: 0;
+    z-index: 1;
+    width:320px;
+     padding-top: 220px;
+}
+
+
+.offer-banner{
+    background: #111;
+    color: white;
+    padding: 70px 80px;
+    position: relative;
+    margin-top: 0px;
+}
+
+.offer-banner h1{
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.offer-banner h1{
+    font-size: 40px;
+    margin-left: 80px;
+    font-weight: 700;
+}
+
+.shop-btn{
+    padding: 15px 40px;
+    font-size: 18px;
+}
+
+.triangle{
+    width: 0;
+    height: 0;
+
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-top: 18px solid #111;
+
+    position: absolute;
+    left: 50%;
+    bottom: -18px;
+
+    transform: translateX(-50%);
+}
+
+.offer-bottom{
+    background: #f8f5f0;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.offer-bottom h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.products-section{
+    background:#ffffff;
+    padding:120px 0;
+}
+
+.section-title{
+    font-size:40px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:15px;
+}
+
+.section-leaf{
+    width:100px;
+    margin-bottom:40px;
+    margin-top: 20px;
+}
+
+.groceries{
+    padding-left:180px;
+    padding-right:180px;
+}
+
+.product-card{
+    text-align:center;
+}
+
+.product-img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.category{
+    color:#8a8a8a;
+    font-size:18px;
+    margin-top:25px;
+    margin-bottom:12px;
+    font-family:'Open Sans',sans-serif;
+}
+
+.product-name{
+    font-size:20px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:10px;
+}
+
+.price{
+    font-size:18px;
+    font-weight:700;
+    color:#111;
+}
+
+.review-section{
+     background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #f4f2ee 100%
+    );
+    padding:120px 0;
+    position:relative;
+}
+
+.review-title{
+    font-size:45px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.review-card{
+    background:white;
+    min-height:490px;
+    padding:60px 35px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+    width:100%;
+}
+
+.review-section .container-fluid{
+    padding-left: 190px;
+    padding-right: 190px;
+}
+
+.stars{
+    color:#f5b301;
+    font-size:25px;
+    margin-bottom:30px;
+}
+
+.review-card p{
+    font-size:18px;
+    color:#555;
+    line-height:1.9;
+}
+
+.review-bg-leaf{
+    position:absolute;
+    left:0;
+    top:0;
+
+    height:600px;
+    width:650px;
+
+    opacity:0.10;
+
+    z-index:0;
+
+    transform: scaleX(-1);
+}
+
+.review-section .container,
+.review-section .text-center{
+    position:relative;
+    z-index:2;
+}
+
+.customer{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+}
+
+.customer img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.customer span{
+    font-size:20px;
+    font-weight:600;
+}
+
+.deal-card{
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("sydney-rae-668606-unsplash.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    min-height:650px;
+
+    border-radius:8px;
+
+    color:white;
+    text-align:center;
+
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+    width: 100%;
+    padding:40px;
+}
+
+.deal-card:hover{
+     background:
+    linear-gradient(
+        rgba(0,0,0,0.60),
+        rgba(0,0,0,0.60)
+    ),
+    url("sydney-rae-668606-unsplash.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+.deal-card h2{
+    font-size:42px;
+    font-weight:700;
+    line-height:1.25;
+}
+
+.deal-card p{
+    font-size:18px;
+    margin:25px 0;
+}
+
+.deal-card p{
+    margin:25px 0;
+    font-size:20px;
+}
+
+.deal-btn{
+    background:#6a9739;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    font-weight:500;
+    margin-top: 50px;
+    width: 50%;
+    margin-left: 30px;
+}
+.deal-btn:hover{
+    background: #8bc34a; 
+    color: white;
+}
+.review-leaf{
+    width:100px;
+    margin-bottom:40px;
+    margin-top: 20px;
+    height: 50px;
+}
+.brands-section{
+    padding:60px 0;
+    background:#f4f2ee;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.brands-title{
+    font-size:25px;
+    font-weight:700;
+}
+
+.brand-logo{
+    width:180px;
+}
+.footer-section{
+    background:#000;
+    color:white;
+    padding-top :90px ;
+    padding-right: 30px ;
+    padding-bottom: 150px ;
+    padding-left: 200px;
+}
+
+.footer-logo{
+    width:220px;
+    margin-bottom:50px;
+}
+
+.footer-tagline{
+    font-size:21px;
+    font-family:'Open Sans', sans-serif ;
+    font-weight:600;
+    line-height:1.8;
+    max-width:260px;
+}
+
+.footer-section h4{
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.footer-section ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-section li{
+    color:#b5b5b5;
+    margin-bottom:15px;
+    font-size:20px;
+    padding-right: 60px;
+}
+.copyright{
+    background:#000;
+    border-top:1px solid #222;
+     padding-top:25px;
+    padding-bottom:25px;
+    padding-left:150px;
+    padding-right:120px;
+}
+
+.copyright p{
+    color:white;
+    margin:0;
+    font-size:20px;
+}
+
+.social-icons{
+    display:flex;
+    gap:30px;
+}
+
+.social-icons i{
+    color:white;
+    font-size:24px;
+}
+
+/* Customize Button */
+
+.customize-btn{
+    position:fixed;
+    right:0;
+    top:35%;
+
+    background:white;
+    padding:18px 22px;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+
+    cursor:pointer;
+    z-index:999;
+}
+
+.customize-btn i{
+    font-size:20px;
+}
+
+.customize-btn span{
+    font-size:18px;
+    font-weight:500;
+}
+
+/* Cart Button */
+
+.cart-btn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+
+    width:80px;
+    height:80px;
+
+    background:#7aa93c;
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    z-index:999;
+}
+
+.cart-btn i{
+    color:white;
+    font-size:34px;
+}
+
+
+/* =========================
+   TABLET (768px - 991px)
+   ========================= */
+@media (max-width: 991px) {
+
+    .navbar-brand,
+    .icons {
+        margin: 0;
+    }
+
+    .hero-section {
+        height: auto;
+        min-height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .hero-content {
+        padding: 20px;
+        transform: none;
+        text-align: center;
+    }
+
+    .main-heading {
+        font-size: 48px;
+    }
+
+    .section-title,
+    .review-title {
+        font-size: 36px;
+    }
+
+    .px-custom,
+    .groceries,
+    .brands-section,
+    .footer-section,
+    .review-section .container-fluid {
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+    }
+
+    .category-column {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .feature-box {
+        width: 100%;
+        height: auto;
+        justify-content: center;
+    }
+
+    .category-card {
+        min-height: auto;
+    }
+
+    .category-img {
+        width: 220px;
+    }
+
+    .offer-banner h1 {
+        font-size: 32px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .footer-section {
+        padding-top: 60px;
+        padding-bottom: 80px;
+    }
+}
+
+
+/* =========================
+   MOBILE (up to 767px)
+   ========================= */
+@media (max-width: 767px) {
+
+    .logo {
+        height: 60px;
+    }
+
+    .nav-link {
+        font-size: 18px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .hero-section {
+        height: auto;
+        min-height: auto;
+        padding: 40px 15px;
+    }
+
+    .hero {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .hero-content {
+        padding: 15px;
+        transform: none;
+        text-align: center;
+    }
+
+    .main-heading {
+        font-size: 34px;
+        margin-top: 20px;
+    }
+
+    .sub-heading {
+        font-size: 18px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .shop-btn {
+        width: 100%;
+    }
+
+    .bg-leaf,
+    .review-bg-leaf {
+        display: none;
+    }
+
+    .px-custom,
+    .groceries,
+    .brands-section,
+    .footer-section,
+    .copyright,
+    .review-section .container-fluid {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+    .feature-box {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .feature-box h5 {
+        font-size: 18px;
+        margin-left: 10px;
+    }
+
+    .feature-box p {
+        font-size: 14px;
+    }
+
+    .product-img {
+        height: 280px;
+    }
+
+    .category-card {
+        min-height: auto;
+        padding: 30px 20px;
+    }
+
+    .category-card h3 {
+        font-size: 30px;
+    }
+
+    .category-img {
+        position: static;
+        width: 100%;
+        padding-top: 20px;
+        margin-top: 20px;
+    }
+
+    .offer-banner {
+        padding: 40px 20px;
+    }
+
+    .offer-banner h1 {
+        font-size: 24px;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .offer-bottom h2 {
+        font-size: 22px;
+    }
+
+    .review-card,
+    .deal-card {
+        min-height: auto;
+    }
+
+    .deal-card h2 {
+        font-size: 28px;
+    }
+
+    .deal-btn {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .brand-logo {
+        width: 120px;
+        margin: 10px auto;
+    }
+
+    .footer-section {
+        text-align: center;
+        padding: 50px 15px;
+    }
+
+    .footer-logo {
+        width: 180px;
+    }
+
+    .copyright .d-flex {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .customize-btn {
+        padding: 12px 15px;
+    }
+
+    .cart-btn {
+        width: 60px;
+        height: 60px;
+    }
+
+    .cart-btn i {
+        font-size: 24px;
+    }
+}
+
+
+/* Badge */
+
+.cart-badge{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:28px;
+    height:28px;
+
+    border-radius:50%;
+
+    background:#19c6a3;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:14px;
+    font-weight:600;
+}
+    </style>
+</head>
+<!-- Customize Button -->
+<div class="customize-btn">
+    <i class="bi bi-palette-fill"></i>
+    <span>Customize</span>
+</div>
+
+<!-- Cart Button -->
+<div class="cart-btn">
+    <span class="cart-badge">0</span>
+    <i class="bi bi-cart3"></i>
+</div>
+<body>
+
+<nav class="navbar navbar-expand-lg py-3 px-5">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="organic-store-logo.svg" class="logo" alt="Organic Store" height="80">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto gap-4">
+                <li class="nav-item"><a class="nav-link fs-5" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="#">Everything</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="#">Groceries</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="#">Juice</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="#">Contact</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-4 icons">
+                <span class="fw-bold text-success fs-5">£0.00</span>
+                <div class="cart-icon">
+                <i class="bi bi-basket-fill text-success fs-4"></i>
+                <span class="badge">0</span>
+                </div>
+                <i class="bi bi-person-fill fs-4"></i>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <!-- LEFT SIDE -->
+            <div class="col-lg-6">
+                 <img src="organic-products-hero.png" class="hero">
+            </div>
+            <!-- RIGHT SIDE -->
+             <div class="col-lg-6 hero-content ps-6">
+
+    <img src="logo-leaf-new.png" class="leaf">
+
+    <h5 class="sub-heading">
+        Best Quality Products
+    </h5>
+
+    <h1 class="main-heading">
+        Join The Organic Movement!
+    </h1>
+
+    <p class="hero-text">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        Ut elit tellus, luctus nec ullamcorper mattis,
+        pulvinar dapibus leo.
+    </p>
+
+    <button class="btn btn-success shop-btn">
+        <i class="bi bi-cart-fill me-2"></i>
+        SHOP NOW
+    </button>
+
+    </div>
+    <img src="bg-leaf.png" class="bg-leaf">
+    </div>
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="container-fluid px-custom">
+        <div class="row text-center">
+
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="feature-box">
+                    <i class="bi bi-truck"></i>
+                    <div>
+                        <h5>Free Shipping</h5>
+                        <p>Above $5 Only</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="feature-box">
+                    <i class="bi bi-patch-check"></i>
+                    <div>
+                        <h5>Certified Organic</h5>
+                        <p>100% Guarantee</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                <div class="feature-box">
+                    <i class="bi bi-cash-stack"></i>
+                    <div>
+                        <h5>Huge Savings</h5>
+                        <p>At Lowest Price</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-box">
+                    <i class="bi bi-recycle"></i>
+                    <div >
+                        <h5>Easy Returns</h5>
+                        <p>No Questions Asked</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="products-section">
+
+    <div class="container-fluid px-4 px-custom">
+
+        <div class="text-center">
+            <h2 class="section-title">Best Selling Products</h2>
+            <img src="logo-leaf-new (1).png" class="section-leaf">
+        </div>
+
+        <div class="container-fluid my-5 groceries">
+        <div class="row mt-5 g-1">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card ">
+                    <img src="coffee-asorted.jpg" class="product-img">
+                    <p class="category">Groceries</p>
+                    <h5 class="product-name"> Assorted Coffee</h5>
+                    <p class="price">$35.00</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <img src="sanitizer.jpg" class="product-img">
+                    <p class="category">Groceries</p>
+                    <h5 class="product-name">Hand Sanitizer</h5>
+                    <p class="price">$35.00</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <img src="red-chillies.jpg" class="product-img">
+                    <p class="category">Groceries</p>
+                    <h5 class="product-name">Handpicked Red Chillies</h5>
+                    <p class="price">$35.00</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="position-relative">
+                    <img src="edible-oil.jpg" class="product-img">
+                     <span class="position-absolute top-0 end-0 bg-success text-white fw-bold rounded-circle p-2 m-2" style="font-size: 0.75rem;">
+                            Sale!
+                        </span>
+                    </div>
+                    <p class="category">Groceries</p>
+                    <h5 class="product-name"> Natural Extracted Edible Oil</h5>
+                   <div class="d-flex justify-content-center gap-2">
+                        <p style="color:lightgray" class="fs-5"><del>£34.00</del></p>
+                        <p class="price">£25.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+</section>
+
+<section class="category-section">
+    <div class="middle-leaf">
+    <img src="basil-leaf.png" alt="">
+</div>
+
+    <div class="container-fluid px-custom px-5">
+        <div class="row justify-content-center g-4 category-column">
+
+            <!-- Card 1 -->
+            <div class="col-lg-4">
+                <div class="category-card px-3">
+                    <h3>Farm Fresh Fruits</h3>
+
+                    <p>
+                        Ut sollicitudin quam vel purus tempus,
+                        vel eleifend felis varius.
+                    </p>
+
+                    <button class="btn shop-now-btn">
+                        SHOP NOW <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+
+                    <img src="product11-free-img.jpg" class="category-img">
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4">
+                <div class="category-card">
+                    <h3>Fresh Vegetables</h3>
+
+                    <p>
+                        Aliquam porta justo nibh, id laoreet
+                        sapien sodales vitae justo.
+                    </p>
+
+                    <button class="btn shop-now-btn">
+                        SHOP NOW <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+
+                    <img src="product13-free-img.jpg" class="category-img">
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4">
+                <div class="category-card">
+                    <h3>Organic Legume</h3>
+
+                    <p>
+                        Phasellus sed urna mattis, viverra
+                        libero sed, aliquam est.
+                    </p>
+
+                    <button class="btn shop-now-btn">
+                        SHOP NOW <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+
+                    <img src="product17-free-img.jpg" class="category-img">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<section class="offer-section">
+
+    <div class="offer-banner">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+
+                <div class="col-md-8">
+                    <h1>Get 25% Off On Your First Purchase!</h1>
+                </div>
+
+                 <div class="col-md-4 text-center">
+                    <a href="#" class="btn btn-success shop-btn">
+                    <i class="bi bi-cart-fill me-2"></i>
+                    SHOP NOW
+                    </a>
+                </div> 
+
+            </div>
+        </div>
+
+        <div class="triangle"></div>
+    </div>
+
+    <div class="offer-bottom">
+        <h2>Try It For Free. No Registration Needed.</h2>
+    </div>
+
+</section>
+
+<section class="products-section">
+
+    <div class="text-center mb-5">
+        <h2 class="section-title">Trending Products</h2>
+        <img src="logo-leaf-new.png" class="section-leaf">
+    </div>
+
+    <div class="container-fluid groceries">
+        <div class="row justify-content-center g-2">
+
+            <!-- Product 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <img src="coffee-asorted.jpg" class="product-img">
+
+                    <p class="category">Groceries</p>
+
+                    <h5 class="product-name">
+                        Assorted Coffee
+                    </h5>
+
+                    <p class="price">£35.00</p>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <img src="orage-juice.jpg" class="product-img">
+
+                    <p class="category">Juice</p>
+
+                    <h5 class="product-name">
+                        Fresh Orange Juice
+                    </h5>
+
+                    <p class="price">£18.00</p>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <img src="sanitizer.jpg" class="product-img">
+
+                    <p class="category">Groceries</p>
+
+                    <h5 class="product-name">
+                        Hand Sanitizer
+                    </h5>
+
+                    <p class="price">£15.00</p>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <img src="red-chillies.jpg" class="product-img">
+
+                    <p class="category">Groceries</p>
+
+                    <h5 class="product-name">
+                        Handpicked Red Chillies
+                    </h5>
+
+                    <p class="price">£19.00</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<section class="review-section">
+
+    <img src="bg-leaf.png" class="review-bg-leaf">
+
+    <div class="text-center">
+        <h2 class="review-title">Customers Reviews</h2>
+        <img src="bg-leaf.png" class="review-leaf">
+    </div>
+
+    <div class="container-fluid">
+        <div class="row align-items-end justify-content-center g-4">
+
+            <!-- Left Review -->
+            <div class="col-lg-4">
+                <div class="review-card">
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                    </p>
+
+                    <div class="customer">
+                        <img src="client02-free-img.png">
+                        <span>Mila Kunis</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Center Offer -->
+            <div class="col-lg-4">
+                <div class="deal-card">
+
+                    <h2>
+                        Deal Of The Day<br>
+                        15% Off On All<br>
+                        Vegetables!
+                    </h2>
+
+                    <p>
+                        I am text block. Click edit button to
+                        change this text.
+                    </p>
+
+                    <button class="btn deal-btn ">
+                        SHOP NOW →
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Right Review -->
+            <div class="col-lg-4">
+                <div class="review-card">
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                    </p>
+
+                    <div class="customer">
+                        <img src="client01-free-img.png">
+                        <span>Mike Sendler</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- Featured Brands -->
+
+<section class="brands-section">
+    <div class="container-fluid">
+        <div class="row align-items-center text-center">
+
+            <div class="col-lg-2">
+                <h5 class="brands-title">Featured Brands:</h5>
+            </div>
+
+            <div class="col-lg-2">
+                <img src="logoipsum-215.svg" class="brand-logo">
+            </div>
+
+            <div class="col-lg-2">
+                <img src="logoipsum-215.svg" class="brand-logo">
+            </div>
+
+            <div class="col-lg-2">
+                <img src="logoipsum-215.svg" class="brand-logo">
+            </div>
+
+            <div class="col-lg-2">
+                <img src="logoipsum-215.svg" class="brand-logo">
+            </div>
+
+            <div class="col-lg-2">
+                <img src="logoipsum-215.svg" class="brand-logo">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+
+<footer class="footer-section">
+
+    <div class="container-fluid">
+
+        <div class="row">
+
+            <!-- Logo Section -->
+
+            <div class="col-lg-3">
+
+                <img src="organic-store-white-logo.png"
+                     class="footer-logo">
+
+                <p class="footer-tagline">
+                    Maecenas mi justo, interdum at consectetur vel,
+                    tristique et arcu.
+                </p>
+
+            </div>
+
+
+            <!-- Website -->
+
+            <div class="col-lg-3">
+
+                <h4>Website</h4>
+
+                <ul>
+                    <li>About</li>
+                    <li>Everything</li>
+                    <li>Groceries</li>
+                    <li>Juice</li>
+                    <li>Contact</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div class="col-lg-3">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li>Know More About Us</li>
+                    <li>Visit Store</li>
+                    <li>Let's Connect</li>
+                    <li>Locate Stores</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Site Links -->
+
+            <div class="col-lg-3">
+
+                <h4>Site Links</h4>
+
+                <ul>
+                    <li>Privacy Policy</li>
+                    <li>Shipping Details</li>
+                    <li>Offers Coupons</li>
+                    <li>Terms & Conditions</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Copyright -->
+
+<section class="copyright">
+
+    <div class="container-fluid">
+
+        <div class="d-flex justify-content-between ">
+
+            <p>
+                Copyright © 2026 | Organic Store
+            </p>
+
+            <div class="social-icons">
+
+                <i class="bi bi-yelp"></i>
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-twitter"></i>
+                <i class="bi bi-instagram"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</body>
+</html>
